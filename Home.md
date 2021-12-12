@@ -1,6 +1,7 @@
 Thanks for using the MCStalker API Wrapper, leaving a star would mean a ton :)
 
 Discord - https://discord.gg/bQhzbg27cm
+
 Create an Issue - https://github.com/TheOnlyWayUp/mcStalkerApiWrapper/issues
 
 **NOTE** - If it any time you're coding and are a bit confused with something regarding the library, you can do -

@@ -2,6 +2,8 @@
 
 *MCStalker: The Next Generation of Griefing*
 
+-----------
+
 **Wiki**
 
 [Introduction](https://github.com/TheOnlyWayUp/mcStalkerApiWrapper/wiki)
@@ -13,5 +15,7 @@
 [The Stats Class](https://github.com/TheOnlyWayUp/mcStalkerApiWrapper/wiki/The-Stats-Class)
 
 [Our Discord](https://discord.gg/bQhzbg27cm)
+
+-----------
 
 *Created by TheOnlyWayUp#1231.*

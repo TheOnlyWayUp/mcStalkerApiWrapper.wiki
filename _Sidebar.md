@@ -16,7 +16,7 @@
 
 [Our Discord](https://discord.gg/bQhzbg27cm)
 
-[Package Requirements](https://github.com/TheOnlyWayUp/mcStalkerApiWrapper/blob/main/mcStalker/requirements.txt)
+<a href="https://github.com/TheOnlyWayUp/mcStalkerApiWrapper/blob/main/mcStalker/requirements.txt" target="_blank">Package Requirements</a>
 
 -----------
 

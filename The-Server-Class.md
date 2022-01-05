@@ -1,3 +1,5 @@
+**The returnTopServers page is slightly outdated, a few new attributes have been added such as whitelist and auth status. Everything has docstrings inside the code, you can import the function and call help(function) to view its functions and parameters. Please do this to receive the most up to date information on functions and attributes.**
+
 This page will tell you how you would request a single Player from the API through their Case Sensitive Username.
 
 ```python
